@@ -1,0 +1,21 @@
+# PDFs (los escaneados pesan mucho y no se versionan)
+*.pdf
+*.PDF
+
+# Audios
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.wma
+
+# Entorno de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
