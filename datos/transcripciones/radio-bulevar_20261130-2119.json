@@ -1,0 +1,335 @@
+{
+ "audio": "radio-bulevar_20261130-2119.mp3",
+ "duracion": 300.0,
+ "segmentos": [
+  {
+   "inicio": 0.27,
+   "fin": 4.49,
+   "texto": "Es por eso y por muchas razones que tanto te quiero",
+   "prob_no_voz": 0.494,
+   "logprob": -0.179
+  },
+  {
+   "inicio": 5.65,
+   "fin": 22.38,
+   "texto": "Porque a veces durmiendo pronuncio tu nombre en mi sueño",
+   "prob_no_voz": 0.494,
+   "logprob": -0.179
+  },
+  {
+   "inicio": 23.92,
+   "fin": 27.86,
+   "texto": "Tu inmensa eternura y tu forma de ser yo te quiero",
+   "prob_no_voz": 0.494,
+   "logprob": -0.179
+  },
+  {
+   "inicio": 29.38,
+   "fin": 44.82,
+   "texto": "Este amor está como tu yo te quiero",
+   "prob_no_voz": 0.494,
+   "logprob": -0.179
+  },
+  {
+   "inicio": 45.54,
+   "fin": 49.99,
+   "texto": "Que estando a tu lado yo siento mi analete",
+   "prob_no_voz": 0.494,
+   "logprob": -0.179
+  },
+  {
+   "inicio": 49.99,
+   "fin": 62.18,
+   "texto": "Es por muchas razones que tanto te quiero",
+   "prob_no_voz": 0.494,
+   "logprob": -0.179
+  },
+  {
+   "inicio": 62.18,
+   "fin": 67.82,
+   "texto": "Nadie en la vida me amó como tú, yo te quiero",
+   "prob_no_voz": 0.44,
+   "logprob": -0.332
+  },
+  {
+   "inicio": 67.82,
+   "fin": 85.0,
+   "texto": "A tu yo siento que nada le haces por muchas razones que tanto te quiero",
+   "prob_no_voz": 0.44,
+   "logprob": -0.332
+  },
+  {
+   "inicio": 85.0,
+   "fin": 136.32,
+   "texto": "Otro te abrazaba, otro te desaba",
+   "prob_no_voz": 0.44,
+   "logprob": -0.332
+  },
+  {
+   "inicio": 136.32,
+   "fin": 141.55,
+   "texto": "Pero eras a mi a quien miraba",
+   "prob_no_voz": 0.44,
+   "logprob": -0.332
+  },
+  {
+   "inicio": 141.55,
+   "fin": 146.6,
+   "texto": "Cara vegetana, dulce apasionada",
+   "prob_no_voz": 0.44,
+   "logprob": -0.332
+  },
+  {
+   "inicio": 146.6,
+   "fin": 151.57,
+   "texto": "Nediste tu amor con una espada",
+   "prob_no_voz": 0.628,
+   "logprob": -0.252
+  },
+  {
+   "inicio": 152.28,
+   "fin": 156.53,
+   "texto": "Hoy en los caminos pagas tu destino",
+   "prob_no_voz": 0.628,
+   "logprob": -0.252
+  },
+  {
+   "inicio": 157.36,
+   "fin": 159.01,
+   "texto": "Vives el amor",
+   "prob_no_voz": 0.628,
+   "logprob": -0.252
+  },
+  {
+   "inicio": 160.24,
+   "fin": 165.71,
+   "texto": "Robas cariño donde están tus ojos tan profundos",
+   "prob_no_voz": 0.628,
+   "logprob": -0.252
+  },
+  {
+   "inicio": 166.5,
+   "fin": 171.59,
+   "texto": "Y aquel fuego de tus labios que eran míos",
+   "prob_no_voz": 0.628,
+   "logprob": -0.252
+  },
+  {
+   "inicio": 171.59,
+   "fin": 175.59,
+   "texto": "El licor que vengo abre mis heridas",
+   "prob_no_voz": 0.628,
+   "logprob": -0.252
+  },
+  {
+   "inicio": 175.59,
+   "fin": 179.99,
+   "texto": "Me emborracha y más te quiero todavía",
+   "prob_no_voz": 0.665,
+   "logprob": -0.279
+  },
+  {
+   "inicio": 180.59,
+   "fin": 184.95,
+   "texto": "Ay, ay, ay, ¿dónde, dónde estás que están a mí?",
+   "prob_no_voz": 0.665,
+   "logprob": -0.279
+  },
+  {
+   "inicio": 186.19,
+   "fin": 189.85,
+   "texto": "Es esta mi canción desesperada",
+   "prob_no_voz": 0.665,
+   "logprob": -0.279
+  },
+  {
+   "inicio": 190.67,
+   "fin": 195.11,
+   "texto": "Que te llama y que te busque en todas partes",
+   "prob_no_voz": 0.665,
+   "logprob": -0.279
+  },
+  {
+   "inicio": 195.11,
+   "fin": 199.55,
+   "texto": "Pero dónde va de ti ya nadie sabe",
+   "prob_no_voz": 0.665,
+   "logprob": -0.279
+  },
+  {
+   "inicio": 201.09,
+   "fin": 205.46,
+   "texto": "Negros tus cabellos en tu cuerpo",
+   "prob_no_voz": 0.665,
+   "logprob": -0.279
+  },
+  {
+   "inicio": 205.46,
+   "fin": 210.46,
+   "texto": "Ancena de amor, de mi bailando",
+   "prob_no_voz": 0.715,
+   "logprob": -0.307
+  },
+  {
+   "inicio": 211.04,
+   "fin": 215.3,
+   "texto": "Otro te abrazaba, otro te besaba",
+   "prob_no_voz": 0.715,
+   "logprob": -0.307
+  },
+  {
+   "inicio": 215.3,
+   "fin": 220.78,
+   "texto": "Grasa a mi, a quien mirabas",
+   "prob_no_voz": 0.715,
+   "logprob": -0.307
+  },
+  {
+   "inicio": 220.78,
+   "fin": 224.18,
+   "texto": "¿Dónde están tus ojos tan profundos?",
+   "prob_no_voz": 0.715,
+   "logprob": -0.307
+  },
+  {
+   "inicio": 225.4,
+   "fin": 229.54,
+   "texto": "Y aquel fuego de tus labios que eran míos",
+   "prob_no_voz": 0.715,
+   "logprob": -0.307
+  },
+  {
+   "inicio": 230.06,
+   "fin": 234.3,
+   "texto": "El licor que veo abre mis heridas",
+   "prob_no_voz": 0.715,
+   "logprob": -0.307
+  },
+  {
+   "inicio": 234.3,
+   "fin": 238.3,
+   "texto": "Me emborracha y más te quiero todavía",
+   "prob_no_voz": 0.624,
+   "logprob": -0.255
+  },
+  {
+   "inicio": 239.3,
+   "fin": 243.74,
+   "texto": "Ay, ay, ay, ¿dónde, dónde estás mi tanamía?",
+   "prob_no_voz": 0.624,
+   "logprob": -0.255
+  },
+  {
+   "inicio": 244.88,
+   "fin": 248.18,
+   "texto": "Es esta mi canción desesperada",
+   "prob_no_voz": 0.624,
+   "logprob": -0.255
+  },
+  {
+   "inicio": 249.25,
+   "fin": 253.44,
+   "texto": "Que te llama y que te busque en todas partes",
+   "prob_no_voz": 0.624,
+   "logprob": -0.255
+  },
+  {
+   "inicio": 254.29,
+   "fin": 257.7,
+   "texto": "Pero dónde va, despidia, nadie sabe",
+   "prob_no_voz": 0.624,
+   "logprob": -0.255
+  },
+  {
+   "inicio": 259.2,
+   "fin": 263.59,
+   "texto": "Negros tus cabellos en tu cuerpo",
+   "prob_no_voz": 0.624,
+   "logprob": -0.255
+  },
+  {
+   "inicio": 263.59,
+   "fin": 266.01,
+   "texto": "tan llena de amor",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 266.58,
+   "fin": 268.62,
+   "texto": "te vi bailando",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 268.62,
+   "fin": 270.95,
+   "texto": "te abrazaba",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 270.95,
+   "fin": 273.25,
+   "texto": "otro te besaba",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 273.43,
+   "fin": 275.64,
+   "texto": "verás a mi",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 275.64,
+   "fin": 277.94,
+   "texto": "a quien miraba",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 278.2,
+   "fin": 280.02,
+   "texto": "cara bequitana",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 280.48,
+   "fin": 282.96,
+   "texto": "dulce apasionada",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 282.96,
+   "fin": 285.26,
+   "texto": "me diste tu amor",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 285.26,
+   "fin": 287.66,
+   "texto": "con una espada",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 287.66,
+   "fin": 290.46,
+   "texto": "los caminos",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  },
+  {
+   "inicio": 290.46,
+   "fin": 292.54,
+   "texto": "pagas tu destino",
+   "prob_no_voz": 0.669,
+   "logprob": -0.222
+  }
+ ]
+}

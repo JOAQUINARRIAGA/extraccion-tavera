@@ -1,0 +1,112 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[margin=1.9cm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{nosep,leftmargin=1.2em}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+\decimalpoint
+
+\title{\vspace{-1.6cm}Conflictos sociales en el Perú y su eco en la radio de Tacna\\
+\large Extracción de datos desde PDFs escaneados y radio en vivo}
+\author{José Tavera}
+\date{30 de noviembre de 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.8cm}
+
+\section*{1. Pregunta}
+¿Qué registró la Defensoría del Pueblo sobre conflictos sociales entre agosto y diciembre de 2025,
+y aparecen esos temas en la programación de las radios de Tacna?
+
+\section*{2. Fuentes y cómo se extrajeron}
+\textbf{Reportes de la Defensoría.} De los 10 reportes mensuales escaneados del curso (agosto 2025--julio 2026,
+5 páginas cada uno) se procesaron 4: N.º 258 (agosto), 259 (setiembre), 260 (octubre) y 262 (diciembre de 2025).
+Cada página se convirtió en imagen a 216 ppp y se leyó con PaddleOCR 3.7 (modelos PP-OCRv6 \emph{medium}, CPU,
+2 procesos en paralelo de 8 hilos). Además del texto renglón por renglón, se guardó la posición de cada palabra. Con esas
+posiciones, un segundo programa enderezó la inclinación del escaneo, ubicó cada ``Cuadro N.º'', lo identificó
+por su título y reconstruyó filas y columnas. Resultado: 8 cuadros por reporte y 7 CSV con columna
+\texttt{mes}, de los cuadros presentes en los 4 meses (348 filas en total).
+
+\textbf{Radio.} Del catálogo \texttt{radios.csv} (348 emisoras) se eligieron las 2 primeras de Tacna que
+respondieron en la prueba del 30 de noviembre: Radio Bulevar y Radio RCC Tacna. Se grabaron 5 minutos de ambas a la
+vez (30/11/2026, 21:19 h) copiando el audio sin recodificar con PyAV. Se transcribió con faster-whisper
+(modelo \emph{small}, int8, CPU, filtro de voz) y cada tramo se clasificó a mano, leyendo la transcripción, como
+noticia, anuncio, música, publicidad o ruido. Las citas se verificaron por programa como copias literales.
+Todo el proceso está en \texttt{scripts/} y se puede repetir.
+
+\section*{3. Lo que registra la Defensoría}
+\begin{table}[h]
+\centering\small
+\caption{Conflictos sociales, nuevos casos y heridos por mes (Cuadros 3, 8, 15 y 22)}
+\begin{tabular}{lrrrrrr}
+\toprule
+Mes del reporte & Total & Activos & Socioambientales & Nuevos & Heridos & Tacna \\
+\midrule
+Agosto 2025    & 195 & 148 & 98 (50.3\%)  & 6  & 3   & 0 \\
+Setiembre 2025 & 199 & 160 & 98 (49.2\%)  & 15 & 1   & 0 \\
+Octubre 2025   & 197 & 166 & 97 (49.2\%)  & 11 & 131 & 0 \\
+Diciembre 2025 & 204 & 164 & 101 (49.5\%) & 10 & 0   & 0 \\
+\bottomrule
+\end{tabular}\\[2pt]
+\footnotesize Fuente: Defensoría del Pueblo, reportes N.º 258, 259, 260 y 262. Extracción propia con PaddleOCR.
+\end{table}
+\vspace{-0.4cm}
+
+\section*{4. Lo que se escuchó en la radio}
+\begin{table}[h]
+\centering\small
+\caption{Contenido de 5 minutos de dos radios de Tacna (\texttt{datos/radios.csv})}
+\begin{tabularx}{\textwidth}{llllX}
+\toprule
+Radio & Minuto & Tipo & Tema & Cita literal (transcripción de Whisper) \\
+\midrule
+Bulevar   & 00:00--05:00 & música     & Dos canciones románticas & --- \\
+RCC Tacna & 00:00--04:14 & música     & Pop y rock               & --- \\
+RCC Tacna & 04:14--04:35 & anuncio    & Canal de denuncias por WhatsApp
+          & ``99.3 FM, primer lugar en cobertura regional, atentos a tus comunicaciones, denuncias, fotos y videos.'' \\
+RCC Tacna & 04:41--05:00 & publicidad & Autopromoción de un programa
+          & ``los mediodías se renuevan en radio RCC, a pedido del público llente.'' \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\vspace{-0.4cm}
+
+\section*{5. Hallazgo}
+El número de conflictos fue estable (195--204 casos, la mitad socioambientales y 6 de cada 10 de estos ligados a
+la minería), pero la violencia no lo fue: octubre de 2025 concentró \textbf{131 heridos y 2 muertos}, frente a
+0--3 heridos en los otros meses. 128 de esos heridos corresponden a un solo caso, la ``crisis política
+(nacional)'', y \textbf{95 de los 131 fueron policías o militares}. En contraste, Tacna no registró ningún conflicto
+en los cuatro meses, y en la muestra de radio no hubo noticias: 9 de los 10 minutos fueron música, y lo único
+cercano al tema fue la invitación de RCC a enviar denuncias. Con una muestra tan pequeña esto no prueba que
+la radio tacneña ignore los conflictos, pero es consistente con una región sin casos activos.
+
+\section*{6. Limitaciones y errores corregidos}
+\begin{itemize}
+\item \textbf{Cobertura.} Solo 4 de los 10 reportes (por tiempo de OCR en CPU: $\sim$1 min por página), y el reporte de
+noviembre (N.º 261) no está en los insumos. La radio son 10 minutos, de noche y de un solo día.
+\item \textbf{Errores del OCR corregidos.} (a) La hoja inclinada partía filas (el ``3'' de Áncash caía en el renglón
+siguiente): se enderezó con la pendiente de cada página. (b) El encabezado ``\%'' se leyó como ``9\%'' y creó una fila
+falsa. (c) Los guiones ``-'' (cero) no siempre se leen: en los cuadros de muertos y heridos se toman como 0. (d) En
+octubre un ``-'' se leyó como ``1'' (confianza 0.89): se descartan lecturas con confianza menor a 0.95. (e) Los nombres
+de casos en dos renglones se unen a su fila.
+\item \textbf{Herramientas.} paddlepaddle 3.3 falla en CPU (error de oneDNN), se usó 3.2.2. Se probó un modelo de OCR
+ligero 4 veces más rápido, pero cometió 60 errores en 585 textos, y se descartó. faster-whisper 1.2.1 no funciona con
+PyAV 19, así que el audio se decodifica por separado. El filtro de voz de Whisper fechaba mal las frases (el anuncio
+de RCC aparecía en 0:00 y no en 4:14); se corrigió con marcas de tiempo por palabra.
+\item \textbf{Inconsistencias de la propia fuente} (verificadas contra la imagen; se dejan tal cual). En agosto, las
+actividades socioambientales suman 100 casos y 103.4\% frente a un total de 98 y 100\%. Los heridos de setiembre de 2025
+son 1 en el reporte de setiembre y ``-'' en los de octubre y diciembre. El cuadro 21 de agosto dice ``julio 2025''.
+El cuadro 23 de octubre no está en la página escaneada, por eso no hay CSV de muertos por mes.
+\item \textbf{Transcripción.} Whisper comete errores (``llente'' por ``oyente'') y transcribe letras de canciones. La
+clasificación por tipo se hizo a mano y no fue revisada por una segunda persona.
+\end{itemize}
+
+\end{document}

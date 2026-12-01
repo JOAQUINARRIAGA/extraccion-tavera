@@ -1,0 +1,41 @@
+{
+ "audio": "radio-rcc-tacna_20261130-2119.aac",
+ "duracion": 300.0,
+ "segmentos": [
+  {
+   "inicio": 254.07,
+   "fin": 263.67,
+   "texto": "99.3 FM, primer lugar en cobertura regional, atentos a tus comunicaciones, denuncias, fotos",
+   "prob_no_voz": 0.128,
+   "logprob": -0.344
+  },
+  {
+   "inicio": 263.67,
+   "fin": 274.87,
+   "texto": "y videos. En nuestra línea whatsapp 956-56-6492, 956-56-6492.",
+   "prob_no_voz": 0.128,
+   "logprob": -0.344
+  },
+  {
+   "inicio": 280.97,
+   "fin": 287.29,
+   "texto": "los mediodías se renuevan en radio RCC, a pedido del público llente.",
+   "prob_no_voz": 0.049,
+   "logprob": -0.343
+  },
+  {
+   "inicio": 289.72,
+   "fin": 294.6,
+   "texto": "Ahora de lunes a viernes, desde las 12 y 30 a 2 de la tarde,",
+   "prob_no_voz": 0.049,
+   "logprob": -0.343
+  },
+  {
+   "inicio": 295.0,
+   "fin": 299.7,
+   "texto": "escuchamos almorzando con boleros y sus invitados.",
+   "prob_no_voz": 0.049,
+   "logprob": -0.343
+  }
+ ]
+}
